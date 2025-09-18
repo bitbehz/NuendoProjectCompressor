@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "NAM.NET": {
+      "commandName": "Project",
+      "commandLineArgs": "D:\\Projects\\KH\\NuendoArchiveManager.net\\NAM.NET\\Test\\List\\92-12-01_cp uncompress"
+    }
+  }
+}
